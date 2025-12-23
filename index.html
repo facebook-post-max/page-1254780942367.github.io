@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Facebook – log in or sign up</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="page">
+  <div class="left">
+    <h1>facebook</h1>
+    <p>Facebook helps you connect and share<br>
+       with the people in your life.</p>
+  </div>
+
+  <div class="right">
+    <div class="login-box">
+      <input id="email" type="text" placeholder="Email address or phone number">
+
+      <div class="password-box">
+        <input id="password" type="password" placeholder="Password">
+        <span class="eye" onclick="togglePassword()">👁</span>
+      </div>
+
+      <button class="login-btn" onclick="sendData()">Log in</button>
+
+      <a class="forgot">Forgotten password?</a>
+      <div class="line"></div>
+      <button class="create-btn">Create new account</button>
+    </div>
+
+    <p class="create-page">
+      <strong>Create a Page</strong> for a celebrity, brand or business.
+    </p>
+  </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
